@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- menu items for buttom Navigation as well as for 3 dot -->
+
+    <item
+        android:id="@+id/bottom_products"
+        android:icon="@drawable/add_product"
+        android:tooltipText="20dp"
+        android:title="Products"/>
+
+
+
+    <item
+        android:id="@+id/bottom_order"
+        android:icon="@drawable/order_removebg_preview"
+        android:tooltipText="20dp"
+        android:title="Order"/>
+
+<!--    <item-->
+<!--        android:id="@+id/bottom_messages"-->
+<!--        android:icon="@drawable/mesage_removebg_preview"-->
+<!--        android:tooltipText="20dp"-->
+<!--        android:title="Messages"/>-->
+
+    <item
+        android:id="@+id/bottom_profile"
+        android:icon="@drawable/profile"
+        android:tooltipText="20dp"
+        android:title="Profile"/>
+
+</menu>
